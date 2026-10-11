@@ -1,7 +1,6 @@
 # web-scraping-toolkit
-Python web scrapers for static and dynamic sites — requests/BeautifulSoup for server-rendered pages, Playwright for JavaScript-loaded content. Handles pagination and exports clean CSV.
 
-Two Python scrapers demonstrating both static and dynamic web scraping approaches.
+Two Python scrapers demonstrating both static and dynamic web scraping: `requests` + BeautifulSoup for server-rendered pages, Playwright for JavaScript-loaded content. Handles pagination and exports clean CSV.
 
 ## Projects
 
@@ -17,8 +16,11 @@ Scrapes a full product catalog using `requests` + `BeautifulSoup`.
 - Exports clean data to CSV
 
 **Run:**
+
+```bash
 pip install requests beautifulsoup4
 python books.py
+```
 
 
 ### 2. Dynamic Scraper — `pw_books.py`
@@ -33,9 +35,12 @@ Scrapes the same site through a real browser using **Playwright**, navigating by
 - Exports to CSV
 
 **Run:**
+
+```bash
 pip install playwright beautifulsoup4
 python -m playwright install
 python pw_books.py
+```
 
 
 ## Why two approaches
