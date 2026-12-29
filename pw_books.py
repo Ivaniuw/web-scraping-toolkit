@@ -21,6 +21,8 @@ with sync_playwright() as p:
 
         print(f"Page {i+1}: scraped {len(books)} books")
         page.click("a:has-text('next')")
+        page.wait_for_url(f"**/page-{i+2}.html")
+        page.wait_for_selector("article.product_pod")
 
     browser.close()
 
